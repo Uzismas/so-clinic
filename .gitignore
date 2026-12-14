@@ -1,3 +1,6 @@
 .vercel
 .env*
 .shots
+
+.vercel
+.env*
